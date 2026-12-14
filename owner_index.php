@@ -132,13 +132,9 @@ $best    = $pdo->query("SELECT b.title, SUM(oi.quantity) AS sold
   <h1>Tankobonbon Manga Library</h1>
   <h3>Contact us</h3>
   <div class="socials">
-    <!-- Email -->
     <a href="mailto:library@tankobonbon.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-    <!-- Phone -->
     <a href="tel:+639524673152" title="Call us"><i class="fa-solid fa-phone"></i></a>
-    <!-- Facebook: real link from your first footer -->
     <a href="https://www.facebook.com/tankobonbon" target="_blank" rel="noopener" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-    <!-- Instagram: removed the long ?fbclid=... tracking part, it isn't needed -->
     <a href="https://www.instagram.com/tankobonbon" target="_blank" rel="noopener" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
   </div>
 <div class="box">
@@ -194,7 +190,7 @@ $best    = $pdo->query("SELECT b.title, SUM(oi.quantity) AS sold
 </div>
 
 
-  <!-- Year updates automatically -->
+ 
   <p class="copy">&copy; <?= date('Y') ?> Tankobonbon Manga Library</p>
 </div>
 
